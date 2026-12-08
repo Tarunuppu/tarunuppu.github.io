@@ -21,3 +21,6 @@ yarn-error.log*
 
 # Claude Code local config
 .claude/
+
+# Session notes for Claude Code, not part of the site
+SESSION-HANDOFF.md
